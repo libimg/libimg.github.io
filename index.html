@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+  <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)" />
+  <meta name="description" content="Open-source imaging, photography, and camera tooling in Rust: libimg, mudroom, and camera." />
+  <meta property="og:title" content="libimg" />
+  <meta property="og:description" content="Open-source imaging, photography, and camera tooling in Rust: libimg, mudroom, and camera." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="libimg" />
+  <meta property="og:url" content="https://libimg.github.io/" />
+  <title>libimg</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <div class="brand">
+        <svg class="brand-mark" width="36" height="36" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="libimg-mark-g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#0f766e" />
+              <stop offset="55%" stop-color="#0369a1" />
+              <stop offset="100%" stop-color="#2563eb" />
+            </linearGradient>
+          </defs>
+          <rect width="32" height="32" rx="8" fill="url(#libimg-mark-g)" />
+          <rect x="7" y="9" width="18" height="14" rx="2.5" fill="none" stroke="#ffffff" stroke-width="2.2" />
+          <circle cx="12.5" cy="14" r="2" fill="#ffffff" />
+          <path d="M9 21l5-4.5 3.5 3 3-2.5 2.5 4z" fill="#ffffff" />
+        </svg>
+        <h1>libimg</h1>
+      </div>
+      <p class="lead">Open-source imaging, photography, and camera tooling in Rust.</p>
+    </header>
+
+    <main aria-label="Projects">
+      <ul class="projects" role="list">
+        <li>
+          <article class="card">
+            <h2>libimg</h2>
+            <p>Safe, portable, budget-enforced Rust image and RAW library, <code>img</code> CLI, and benchmark suite.</p>
+            <div class="card-links">
+              <a href="https://libimg.github.io/libimg/" aria-label="libimg Docs &amp; Benchmarks">Docs &amp; Benchmarks <span aria-hidden="true">&rarr;</span></a>
+              <a href="https://github.com/libimg/libimg" aria-label="libimg on GitHub">GitHub <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <h2>mudroom</h2>
+            <p>Fast, local-first photo ingest, catalog sync, and GPU workbench built on <code>libimg</code>.</p>
+            <div class="card-links">
+              <a href="https://github.com/libimg/mudroom" aria-label="mudroom on GitHub">GitHub <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <h2>camera</h2>
+            <p>Clean-room multi-camera firmware tooling, tethered testing, and autofocus in Rust, with a client-side WebAssembly app.</p>
+            <div class="card-links">
+              <a href="https://libimg.github.io/camera/" aria-label="camera Web App">Web App <span aria-hidden="true">&rarr;</span></a>
+              <a href="https://github.com/libimg/camera" aria-label="camera on GitHub">GitHub <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </main>
+
+    <footer class="site-footer">
+      <a href="https://github.com/libimg">github.com/libimg</a>
+      <span aria-hidden="true">&middot;</span>
+      <a href="https://github.com/libimg/libimg.github.io">Site source</a>
+    </footer>
+  </div>
+</body>
+</html>
